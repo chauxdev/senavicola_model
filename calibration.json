@@ -1,0 +1,20 @@
+{
+  "blur_kernel": 3,
+  "use_adaptive": true,
+  "adaptive_block": 11,
+  "adaptive_c": 4,
+  "morph_kernel": 2,
+  "clahe_clip": 2.0,
+  "segment_threshold": 0.12,
+  "min_display_area": 0.01,
+  "max_display_area": 0.9,
+  "min_aspect_ratio": 1.5,
+  "max_aspect_ratio": 10.0,
+  "dark_digits": 1,
+  "use_manual_roi": 1,
+  "manual_roi_x": 30,
+  "manual_roi_y": 61,
+  "manual_roi_w": 17,
+  "manual_roi_h": 11,
+  "shear_factor": 0.25
+}

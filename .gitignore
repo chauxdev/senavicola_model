@@ -1,0 +1,11 @@
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IGNORAR IMÁGENES DE PRUEBA Y DEPURACIÓN
+imagenes/
+
+# Archivos del sistema o entornos
+.DS_Store
+venv/
